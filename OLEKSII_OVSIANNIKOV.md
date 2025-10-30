@@ -1,0 +1,3 @@
+## Hello my name is OLEKSII OVSIANNIKOV
+### My favorite sport is boxing and football *I love **boxing** because it allows me to test myself - my strength, myendurance, and my mental toughness* *And **Football** is my other favorite because it´s a team sport. I like the teamwork, communication, and energy when everyone works together toward one goal*
+### *One of the favotite team of music **[Guns N' Roses - November Rain](https://www.youtube.com/watch?v=8SbUC-UaAxE)**, An interesting fact about me is that I fell in love with my wife the first time I saw her photo - even before we met in person*
